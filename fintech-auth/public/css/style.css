@@ -1,0 +1,15 @@
+body.bg-fintech {
+    background-image: url("https://images.unsplash.com/photo-1551288049-bebda4e38f71");
+    background-repeat: repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+}
+
+.hero-box {
+    background: rgba(0,0,0,0.7);
+    padding: 50px;
+    border-radius: 15px;
+    text-align: center;
+}
